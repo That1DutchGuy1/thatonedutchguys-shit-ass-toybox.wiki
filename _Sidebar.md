@@ -3,7 +3,7 @@
 <h1>The King's Navigation</h1>
 <img src="https://raw.githubusercontent.com/That1DutchGuy1/thatonedutchguys-shit-ass-toybox/refs/heads/main/memes-vs-zombies/assets/projectiles/dinner-goblet.png" width="120" alt="Dinner Goblet">
 
-**[Home / Lore](Home)**  
+**[Home / Wiki](Home)**  
 **[Privacy Policy](Privacy-Policy)**
 
 ---
